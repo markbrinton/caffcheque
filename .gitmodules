@@ -1,0 +1,6 @@
+[submodule "caffstep"]
+	path = caffstep
+	url = git@github.com:markbrinton/caffstep.git
+[submodule "caff"]
+	path = caff
+	url = git@github.com:markbrinton/caff.git
